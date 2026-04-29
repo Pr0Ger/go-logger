@@ -1,9 +1,9 @@
 module go.pr0ger.dev/logger
 
-go 1.20
+go 1.25.0
 
 require (
-	github.com/getsentry/sentry-go v0.29.1
+	github.com/getsentry/sentry-go v0.46.1
 	github.com/golang/mock v1.6.0
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.10.0
